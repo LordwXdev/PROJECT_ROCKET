@@ -5,6 +5,7 @@
 #include <stdlib.h>
 #include <string.h>
 
+
 void menu() { //the main display of the mennu.
 
     printf("\n");
@@ -19,6 +20,7 @@ void menu() { //the main display of the mennu.
     printf("8. Export <file>\n");
     printf("9. Exit\n");
 }
+
 
 void search_menu() { //that is for the in-depth search menu, no ask but we made that even
 
