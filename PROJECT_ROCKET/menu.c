@@ -195,6 +195,7 @@ void run_menu() {
                             printf("Entrez le status : \n");
                             printf("1. Scheduled\n2. Success\n3. Failure\n4. Delayed\n5. Cancelled\n");
                 int status_choice = get_choice();
+                
                 switch (status_choice) {
                     case 1:
                         strcpy(buffer, "Scheduled");
