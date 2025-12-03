@@ -10,7 +10,7 @@ void search_by_id(rocket* head, const char* id) {
     int found=0;
     while (current) {
         if (strcmp(current->id, id) == 0) {
-            printf("\033[2J\033[H");
+            printf("\033[2J\033 [H");
             printf("ID: %s\nDate: %s\nVehicle: %s\nMission: %s\nSite: %s\nStatus: %s\n",
                 current->id, current->date, current->vehicle,
                    current->mission, current->site, current->status);
